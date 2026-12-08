@@ -1,0 +1,6 @@
+# Model weights are large binaries: download them, don't commit them.
+*.weights
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
